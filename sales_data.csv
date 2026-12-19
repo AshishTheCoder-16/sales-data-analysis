@@ -1,0 +1,12 @@
+
+Order_ID,Date,Product,Category,City,Quantity,Price
+101,2026-01-05,Laptop,Electronics,Pune,2,45000
+102,2026-01-08,Mouse,Accessories,Nagpur,5,500
+103,2026-01-12,Keyboard,Accessories,Pune,3,1200
+104,2026-02-02,Monitor,Electronics,Mumbai,2,12000
+105,2026-02-10,Laptop,Electronics,Nagpur,1,45000
+106,2026-02-15,Mouse,Accessories,Mumbai,4,500
+107,2026-03-03,Keyboard,Accessories,Nagpur,2,1200
+108,2026-03-11,Monitor,Electronics,Pune,3,12000
+109,2026-03-18,Laptop,Electronics,Mumbai,1,45000
+110,2026-03-22,Mouse,Accessories,Pune,6,500
